@@ -1,10 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
-  <!-- xiyuan: Flexoki light. Sidebar (spaces + folder menu, agents), terminal, Changes panel with git actions. -->
+  <!-- Xiyuan on Herdr 0.1.20: the active tab joins the terminal and Changes surface. -->
   <rect width="320" height="200" fill="#F2F0E5"/>
 
   <!-- sidebar -->
   <rect width="64" height="200" fill="#F2F0E5"/>
-  <rect x="6" y="6" width="22" height="4" rx="2" fill="#100F0F"/>
+  <rect x="5" y="3" width="47" height="10" rx="3" fill="#E6E4D9"/>
+  <circle cx="11" cy="7.5" r="1.6" fill="none" stroke="#6F6E69" stroke-width="0.7"/>
+  <path d="m12 8.7 1.5 1.5" stroke="#6F6E69" stroke-width="0.7"/>
+  <rect x="17" y="7" width="24" height="2" rx="1" fill="#6F6E69"/>
+  <rect x="55" y="5" width="6" height="6" rx="1" fill="none" stroke="#6F6E69" stroke-width="0.7"/>
   <rect x="6" y="20" width="16" height="2.5" rx="1" fill="#B7B5AC"/>
   <!-- folder button (pressed) and + -->
   <rect x="42" y="16" width="9" height="9" rx="2" fill="#E6E4D9"/>
@@ -19,18 +23,20 @@
   <rect x="6" y="106" width="16" height="2.5" rx="1" fill="#B7B5AC"/>
   <circle cx="9" cy="118" r="2" fill="#D0A215"/><rect x="15" y="116.5" width="30" height="3" rx="1" fill="#6F6E69"/>
   <circle cx="9" cy="129" r="2" fill="#879A39"/><rect x="15" y="127.5" width="24" height="3" rx="1" fill="#6F6E69"/>
-  <rect x="6" y="182" width="40" height="3" rx="1" fill="#B7B5AC"/>
-  <rect x="64" width="1" height="200" fill="#DAD8CE"/>
+  <path d="M5 187h54" stroke="#DAD8CE" stroke-width="0.7"/>
+  <rect x="6" y="192" width="27" height="2.5" rx="1" fill="#B7B5AC"/>
+  <circle cx="56" cy="193" r="2.2" fill="none" stroke="#6F6E69" stroke-width="0.8"/>
 
-  <!-- tabs -->
-  <rect x="65" width="255" height="14" fill="#F2F0E5"/>
-  <rect x="69" y="3" width="34" height="9" rx="2.5" fill="#FFFCF0" stroke="#DAD8CE" stroke-width="0.5"/>
-  <rect x="73" y="6.5" width="22" height="2.5" rx="1" fill="#100F0F"/>
-  <rect x="109" y="6.5" width="20" height="2.5" rx="1" fill="#B7B5AC"/>
+  <!-- active tab and shared surface -->
+  <rect x="66" y="14" width="250" height="182" rx="5" fill="#FFFCF0"/>
+  <path d="M68 15V8a4 4 0 0 1 4-4h29a4 4 0 0 1 4 4v7z" fill="#FFFCF0"/>
+  <rect x="74" y="7.5" width="22" height="2.5" rx="1" fill="#100F0F"/>
+  <rect x="113" y="7.5" width="20" height="2.5" rx="1" fill="#B7B5AC"/>
   <rect x="290" y="5" width="24" height="5" rx="1.5" fill="#E6E4D9"/>
 
-  <!-- terminal -->
-  <rect x="68" y="16" width="166" height="170" rx="4" fill="#FFFCF0" stroke="#205EA6" stroke-width="0.8"/>
+  <!-- pane header and terminal -->
+  <rect x="73" y="18" width="18" height="2" rx="1" fill="#6F6E69"/>
+  <rect x="94" y="18" width="12" height="2" rx="1" fill="#B7B5AC"/>
   <g fill="#6F6E69">
     <rect x="76" y="24" width="8" height="2.5" rx="1" fill="#879A39"/><rect x="87" y="24" width="50" height="2.5" rx="1" fill="#100F0F"/>
     <rect x="76" y="31" width="90" height="2.5" rx="1"/>
@@ -43,8 +49,7 @@
   </g>
 
   <!-- changes panel -->
-  <rect x="237" y="14" width="1" height="174" fill="#DAD8CE"/>
-  <rect x="238" y="14" width="82" height="174" fill="#FFFCF0"/>
+  <rect x="237" y="15" width="1" height="180" fill="#DAD8CE"/>
   <rect x="242" y="19" width="22" height="3" rx="1" fill="#100F0F"/>
   <!-- branch bar: name ↑1, Fetch / Pull / Push -->
   <rect x="242" y="27" width="16" height="2.5" rx="1" fill="#6F6E69"/><rect x="260" y="27" width="5" height="2.5" rx="1" fill="#879A39"/>
@@ -69,10 +74,6 @@
   <rect x="245" y="163.5" width="30" height="2" rx="1" fill="#B7B5AC"/>
   <rect x="270" y="174" width="26" height="7" rx="1.5" fill="none" stroke="#DAD8CE" stroke-width="0.6"/>
   <rect x="298" y="174" width="18" height="7" rx="1.5" fill="#100F0F"/>
-
-  <!-- status bar -->
-  <rect x="65" y="188" width="255" height="12" fill="#F2F0E5"/>
-  <rect x="70" y="192.5" width="30" height="2.5" rx="1" fill="#B7B5AC"/>
 
   <!-- folder menu dropped down from the folder button -->
   <g>
